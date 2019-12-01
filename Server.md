@@ -14,4 +14,5 @@ Questo è il risultato della GUI creata da me.
 
 
 
-3. L'ultima classe è importante per la corretta connessione per inviare i messaggi.
+3. L'ultima classe è importante per la corretta connessione per l'invio dei messaggi.
+![](https://github.com/Giorgi-Enrico-Peano-5ci/Chat-UDP/blob/master/Immagini/ClientServer.PNG)
