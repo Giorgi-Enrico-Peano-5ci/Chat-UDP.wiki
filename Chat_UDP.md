@@ -23,3 +23,6 @@ In poche parole, un client può essere considerato sia un dispositivo hardware, 
 ## Cos'è un Server?
 In informatica, il server (si pronuncia server, letteralmente serviente o servitore) indica una componente hardware o software che fornisce i dati richiesti da una o più altre componenti, dette client. In altre parole, un server non è altro che un computer e/o un programma in grado di rispondere alle richieste fatte da altri computer e/o da altri programmi. Ad esempio, un server di posta elettronica potrebbe essere visto come una sorta di ufficio postale dove i vari utenti, ossia i client, si recano per svolgere le proprie mansioni.
 A differenza di un client, un server deve però essere capace di gestire tutti gli accessi, le risorse e i dati che gli vengono chiesti, per cui deve avere sia la potenza necessaria per assolvere a questi compiti, sia essere sempre in funzione, in modo tale da poter soddisfare di volta in volta le varie richieste dei client.
+
+
+![](https://github.com/Giorgi-Enrico-Peano-5ci/Chat-UDP/blob/master/Immagini/Server-Differenza-tra-server-e-client.jpg)
